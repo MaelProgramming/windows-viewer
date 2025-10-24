@@ -1,0 +1,12 @@
+{
+  "blockedApps": ["notepad.exe", "calculator.exe", "game.exe"],
+  "allowedHours": {
+    "Monday": ["08:00-20:00"],
+    "Tuesday": ["08:00-20:00"],
+    "Wednesday": ["08:00-20:00"],
+    "Thursday": ["08:00-20:00"],
+    "Friday": ["08:00-20:00"],
+    "Saturday": ["10:00-18:00"],
+    "Sunday": ["10:00-18:00"]
+  }
+}

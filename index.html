@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Blocked Apps</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f5;
+      margin: 20px;
+      color: #333;
+    }
+
+    h1,
+    h2 {
+      color: #2c3e50;
+    }
+
+    input {
+      padding: 8px 12px;
+      font-size: 14px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      width: 200px;
+      margin-right: 10px;
+    }
+
+    button {
+      padding: 8px 16px;
+      font-size: 14px;
+      border: none;
+      border-radius: 4px;
+      background-color: #3498db;
+      color: white;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    button:hover {
+      background-color: #2980b9;
+    }
+
+    #blockedList {
+      margin-top: 15px;
+      padding-left: 20px;
+      list-style-type: disc;
+      max-height: 150px;
+      overflow-y: auto;
+      background-color: #fff;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      padding: 10px;
+    }
+
+    #blockedList li {
+      margin-bottom: 5px;
+    }
+
+    #log {
+      margin-top: 15px;
+      height: 300px;
+      overflow-y: auto;
+      background: #fff;
+      border: 1px solid #ccc;
+      padding: 10px;
+      border-radius: 4px;
+      font-family: monospace;
+      font-size: 13px;
+    }
+
+    input:focus,
+    button:focus {
+      outline: none;
+      box-shadow: 0 0 3px #3498db;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Applications bloquées</h1>
+  <input id="inputApp" placeholder="Nom app (ex: notepad.exe)">
+  <button id="btnAdd">Ajouter</button>
+
+  <ul id="blockedList"></ul>
+
+  <h2>Logs</h2>
+  <div id="log" style="height:300px; overflow-y:auto; background:#f9f9f9; padding:10px"></div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
